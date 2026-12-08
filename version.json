@@ -1,14 +1,11 @@
 {
-  "version": "1.0.3",
-  "release_date": "2026-11-06",
-  "download_url": "https://github.com/samvanneath/DUB-TV/releases/download/v1.0.3/DUB-TV-Studio.exe",
+  "version": "1.0.5",
+  "release_date": "2026-12-08",
+  "download_url": "https://huggingface.co/Samvanneath/DUB-TV/resolve/main/DUB-TV-Studio.exe",
   "changelog": [
-    "កំណែថ្មី v1.0.3",
-    "បន្ថែមមុខងារ Multi-Logo Studio: ដាក់ Logo បានច្រើនស្រទាប់ក្នុងពេលតែមួយ",
-    "បន្ថែមបណ្ណាល័យ Logo រក្សាទុក (Saved Logo Library) ចុចប្រើប្រាស់ ១-Click",
-    "ដោះស្រាយបញ្ហា OpenCV អានរូបភាពក្នុង Folder ឈ្មោះខ្មែរ (Unicode Path Fix)",
-    "បង្កើនល្បឿន faster-whisper និង TTS ដំណើរការស្រាល និងរលូនលើ CPU",
-    "កែលម្អការកាត់ភ្លេង Mid-Side SFX និងប្រព័ន្ធ Auto-Update កាន់តែរលូន",
-    "ច្របាច់បញ្ចូល Single-File .exe ដំណើរការលើ Windows គ្រប់ម៉ាស៊ីនដោយមិនបាច់មាន Folder អម"
+    "កំណែថ្មី v1.0.5",
+    "កែសម្រួលបញ្ហាលោតផ្ទាំង Windows Terminal ច្រើនដងនៅពេលបើកប្រើ .exe លើម៉ាស៊ីនអ្នកដទៃ (Windows 11)",
+    "បន្ថែម CREATE_NO_WINDOW និង timeout សម្រាប់ដំណើរការ subprocess (License, Hardware Detector, FFmpeg, Pydub)",
+    "រក្សាដំណើរការស្ងាត់ស្ងៀម និងស្ថេរភាពខ្ពស់ជាងមុនសម្រាប់ Single-File Standalone .exe"
   ]
 }
