@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "release_date": "2026-12-08",
+  "version": "1.0.6",
+  "release_date": "2026-12-11",
   "download_url": "https://huggingface.co/Samvanneath/DUB-TV/resolve/main/DUB-TV-Studio.exe",
   "changelog": [
-    "កំណែថ្មី v1.0.5",
-    "កែសម្រួលបញ្ហាលោតផ្ទាំង Windows Terminal ច្រើនដងនៅពេលបើកប្រើ .exe លើម៉ាស៊ីនអ្នកដទៃ (Windows 11)",
-    "បន្ថែម CREATE_NO_WINDOW និង timeout សម្រាប់ដំណើរការ subprocess (License, Hardware Detector, FFmpeg, Pydub)",
-    "រក្សាដំណើរការស្ងាត់ស្ងៀម និងស្ថេរភាពខ្ពស់ជាងមុនសម្រាប់ Single-File Standalone .exe"
+    "កំណែថ្មី v1.0.6",
+    "បន្ថែមប្រព័ន្ធបកប្រែ Parallel Workers (1–30) និងប៊ូតុង ⚡ សម្រាប់កំណត់ល្បឿន Custom API ដោយផ្ទាល់ក្នុងកម្មវិធី",
+    "បន្ថែមប៊ូតុង 📊 សមតុល្យ សម្រាប់ពិនិត្យ Token នៅសល់, RPM និងថ្ងៃផុតកំណត់របស់ API Key ដោយផ្ទាល់",
+    "បន្ថែម Auto-retry ការពារ HTTP 429 Rate Limit ពេលបកប្រែតាម Custom API"
   ]
 }
